@@ -1,209 +1,258 @@
 # Learning Playwright
 
-LearningPlaywright is a beginner-friendly repository for learning JavaScript fundamentals and exploring Playwright concepts with practical examples.
+[![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=000000)](https://developer.mozilla.org/docs/Web/JavaScript)
+[![Playwright](https://img.shields.io/badge/Playwright-45ba4b?style=for-the-badge&logo=playwright&logoColor=ffffff)](https://playwright.dev/)
+[![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=ffffff)](https://nodejs.org/)
 
-Latest updates (2026-12-08)
+> A practical, chapter-by-chapter learning repository for JavaScript fundamentals and Playwright automation.
 
-- Added Chapter 8: Switch Case examples.
-- Added Chapter 9: User Input (learning placeholder for interactive input concepts).
-- Added README documentation for every chapter and the Tasks folder.
+This repository is my hands-on companion for learning JavaScript and building strong test automation foundations. Code from each lesson is kept as a runnable example so concepts can be read, executed, and practiced locally.
 
-## Repository
+> Content continues to grow as new chapters and practice tasks are added.
 
-- Owner: RoshaniPagare
-- Repo: LearningPlaywright
-- Primary language: JavaScript
+## What You'll Learn
 
-## Structure
+- JavaScript fundamentals — variables, scope, hoisting, literals, and operators
+- Control flow — conditions, switch cases, and user input
+- Core programming skills — loops, arrays, functions, and interview-style exercises
+- Test automation foundations — Playwright concepts and practical automation workflows
+- Modern QA — debugging, browser automation, and maintainable test design
 
-| Folder | Content |
-|---|---|
-| `Tasks` | Practice tasks and exercise-based learning files |
-| `chapter_01_Basics` | JavaScript basics and setup verification examples |
-| `chapter_02_Javascript_Concepts` | JavaScript fundamentals, syntax, and concept explanations |
-| `chapter_03_Identifier_Literals` | Identifiers, literals, and editor shortcuts |
-| `chapter_04_TypesOfVariables` | `var`, `let`, `const`, scope, hoisting, and function basics |
-| `chapter_05_Literal` | Literal types, values, and data concepts |
-| `chapter_06_Operators` | Arithmetic, assignment, comparison, logical, and ternary operators |
-| `chapter_07_if_else` | Conditional statements and decision-making examples |
-| `chapter_08_Switch_Case` | `switch`, `case`, `break`, default behavior, grouping, and strict matching examples |
-| `chapter_09_UserInput.js` | Planned/placeholder chapter for interactive JavaScript user input |
-| `README.md` | Project overview and onboarding guide |
+## Curriculum Roadmap
 
-## Topics Covered
+| Chapter | Topic | Status |
+|---|---|---|
+| 01 | JavaScript Basics | ✅ Available |
+| 02 | JavaScript Concepts | ✅ Available |
+| 03 | Identifier Rules & VS Code Shortcuts | ✅ Available |
+| 04 | Types of Variables | ✅ Available |
+| 05 | Literals | ✅ Available |
+| 06 | Operators | ✅ Available |
+| 07 | If / Else | ✅ Available |
+| 08 | Switch Case | ✅ Available |
+| 09 | User Input | 🚧 Planned |
+| 10+ | Loops, arrays, functions, and more | 🚧 Coming soon |
 
-### JavaScript Basics & Setup
-- JavaScript basics and fundamentals
-- Node.js setup and verification
-- JavaScript console and output methods
-- Running JavaScript files with Node.js
+## Repository Structure
 
-### Identifiers & Naming Conventions
-- JavaScript identifier rules and naming conventions
-- Identifier naming styles: camelCase, PascalCase, snake_case, SCREAMING_SNAKE_CASE, kebab-case, Train-Case, dot.case, and Hungarian notation
-- Reserved keywords and valid identifiers
-- JavaScript comments (single-line and multi-line)
-- VS Code shortcuts for Windows and macOS
+```text
+LearningPlaywright/
+├── chapter_01_Basics/
+├── chapter_02_Javascript_Concepts/
+├── chapter_03_Identifier_Literals/
+├── chapter_04_TypesOfVariables/
+├── chapter_05_Literal/
+├── chapter_06_Operators/
+├── chapter_07_if_else/
+├── chapter_08_Switch_Case/
+├── chapter_09_UserInput.js/
+├── Tasks/
+│   ├── Task1_Chapter_06_Ternary_Operator/
+│   ├── Task2/
+│   └── Task3_If_Else/
+└── README.md
+```
 
-### Variables & Declaration
-- `var`, `let`, and `const` differences
-- Variable declaration and initialization
-- Global vs local scope
-- Function scope and block scope
-- Temporal Dead Zone (TDZ)
-- Hoisting behavior for variables and functions
+Each chapter contains a local `README.md` describing the topics, files, and commands for that chapter.
 
-### Hoisting & Scope
-- Function hoisting and function expressions
-- Variable hoisting mechanisms
-- Global, function, and block scope
-- Nested scopes and scope chain
-- Lexical environment and closure concepts
-
-### Literals & Data Types
-- JavaScript literals: numbers, strings, booleans, `null`, and `undefined`
-- Number literals, exponentials, `NaN`, and `Infinity`
-- String literals and escape sequences
-- Template literals and interpolation
-- `null` vs `undefined`
-- Boolean literals: `true` and `false`
-
-### Operators
-- Arithmetic operators: `+`, `-`, `*`, `/`, `%`, `**`
-- Assignment operators: `=`, `+=`, `-=`, `*=`, `/=`, `%=`
-- Comparison operators: `==`, `!=`, `===`, `!==`, `<`, `>`, `<=`, `>=`
-- Logical operators: `&&`, `||`, `!`
-- Ternary operator
-- `typeof` operator
-- Increment and decrement operators: `++`, `--`
-- Operator precedence and associativity
-
-### Conditional Logic
-- `if`, `else if`, and `else` statements
-- Comparison-based branching
-- Real-world decision-making examples in JavaScript
-
-### Switch Case
-- `switch` statement syntax and usage
-- Multi-way branching with `switch`
-- Fall-through behavior and `break` statements
-- Practical examples using `switch` cases
-
-### User Input
-- Handling user input in JavaScript
-- Interactive examples for user-driven scenarios
-- Concepts of prompts, alerts, and input validation
-
-## What You'll Find
-
-- JavaScript fundamentals with runnable example files
-- Beginner-friendly explanations for core programming concepts
-- Variable declaration examples with `var`, `let`, and `const`
-- Operator examples covering arithmetic, logical, and comparison operations
-- Practice exercises and task files for hands-on learning
-- VS Code references and beginner notes for JavaScript development
-
-## Getting Started / Installation
+## Quick Start
 
 ### Prerequisites
 
-- Node.js (recommended >= 16)
-- npm or yarn
-- Optional: VS Code or any text editor
+| Tool | Recommended Version | Purpose |
+|---|---:|---|
+| Node.js | 18+ LTS | Run JavaScript examples |
+| npm | Bundled with Node.js | Package management |
+| Git | Latest | Clone and contribute |
+| VS Code | Latest | Recommended editor |
 
-### Quick Setup
-
-1. Clone the repository:
-
-   ```bash
-   git clone https://github.com/RoshaniPagare/LearningPlaywright.git
-   cd LearningPlaywright
-   ```
-
-2. Install dependencies (if any):
-
-   ```bash
-   npm install
-   ```
-
-   or
-
-   ```bash
-   yarn install
-   ```
-
-3. If you add Playwright tests and want to run browsers:
-
-   ```bash
-   npx playwright install
-   ```
-
-## How to Run Examples
-
-### JavaScript Files
-
-Run standalone JavaScript examples with Node.js:
+### Setup
 
 ```bash
+# 1. Clone the repository
+git clone https://github.com/RoshaniPagare/LearningPlaywright.git
+cd LearningPlaywright
+
+# 2. Verify Node.js
+node --version
+
+# 3. Run an example
 node chapter_01_Basics/01_Basics.js
 ```
 
-Example usage for other chapters:
+If you add Playwright tests later:
 
 ```bash
-node chapter_06_Operators/06_Operators.js
+npm init playwright@latest
+npx playwright install
 ```
 
-### Playwright Tests
+## Weekly Learning Plan
+
+| Week | Topic | Goal |
+|---|---|---|
+| 1 | Basics & setup | Run JavaScript and understand console output |
+| 2 | Variables & hoisting | Master `var`, `let`, `const`, scope, and TDZ |
+| 3 | Identifiers & literals | Read and write valid JavaScript values |
+| 4 | Operators | Understand expressions, comparisons, and ternary logic |
+| 5 | Control flow | Use `if`, `else`, `switch`, and decision logic |
+| 6 | Practice tasks | Apply concepts to realistic coding problems |
+
+## Chapter Overview
+
+### Chapter 1 — JavaScript Basics
+
+Location: `chapter_01_Basics/`
+
+Covers setup verification, console output, JavaScript basics, and hot-code experiments.
 
 ```bash
+node chapter_01_Basics/01_Basics.js
+node chapter_01_Basics/03_JS_Verify_Setup.js
+```
+
+### Chapter 2 — JavaScript Concepts
+
+Location: `chapter_02_Javascript_Concepts/`
+
+Covers JavaScript fundamentals, identifier rules and names, and comments.
+
+```bash
+node chapter_02_Javascript_Concepts/06_Identifier_Rules.js
+node chapter_02_Javascript_Concepts/08_JS_Comments.js
+```
+
+### Chapter 3 — Identifiers & Editor Shortcuts
+
+Location: `chapter_03_Identifier_Literals/`
+
+Includes VS Code shortcut references for macOS and Windows.
+
+### Chapter 4 — Types of Variables
+
+Location: `chapter_04_TypesOfVariables/`
+
+Covers `var`, `let`, `const`, functions, scope, hoisting, and the Temporal Dead Zone.
+
+```bash
+node chapter_04_TypesOfVariables/16_Hoisting.js
+node chapter_04_TypesOfVariables/18_let_Hoisting_TDZ.js
+```
+
+### Chapter 5 — Literals
+
+Location: `chapter_05_Literal/`
+
+Covers strings, numbers, booleans, `null`, `undefined`, template literals, and quote styles.
+
+```bash
+node chapter_05_Literal/22_Literal.js
+node chapter_05_Literal/27_template_literal.js
+```
+
+### Chapter 6 — Operators
+
+Location: `chapter_06_Operators/`
+
+Covers assignment, arithmetic, modulus, exponentiation, comparisons, logical operators, ternary expressions, `typeof`, and increment/decrement behavior.
+
+```bash
+node chapter_06_Operators/41_Ternary_Operator.js
+node chapter_06_Operators/43_null_operator.js
+node chapter_06_Operators/44_increament_decreament.js
+```
+
+### Chapter 7 — If / Else
+
+Location: `chapter_07_if_else/`
+
+Covers basic conditions, else-if ladders, API-style decisions, even/odd checks, grades, and leap years.
+
+```bash
+node chapter_07_if_else/57_Grade_calculator.js
+node chapter_07_if_else/58_leap_year.js
+```
+
+### Chapter 8 — Switch Case
+
+Location: `chapter_08_Switch_Case/`
+
+Covers `switch`, `case`, `break`, `default`, fall-through, grouped cases, strict matching, and interview-style questions.
+
+```bash
+node chapter_08_Switch_Case/59_switch_case.js
+node chapter_08_Switch_Case/67_IQ4.js
+```
+
+> Switch statements use strict equality: `case` values must match both type and value.
+
+### Chapter 9 — User Input
+
+Location: `chapter_09_UserInput.js/`
+
+This folder is a planned learning space for browser prompts, Node.js input, validation, and Playwright-based input scenarios.
+
+## Practice Tasks
+
+Location: `Tasks/`
+
+- Ternary operator exercises
+- Increment and decrement exercises
+- If/else scenarios such as bug severity, health reports, HTTP status categories, and login lockouts
+
+```bash
+node Tasks/Task1_Chapter_06_Ternary_Operator/Task1_Ternary_Operator.js
+node Tasks/Task2/Task2_Chapter_06_increment_decreament.js
+```
+
+## Useful Commands
+
+```bash
+# Run JavaScript
+node <file.js>
+
+# Run a chapter example
+node chapter_06_Operators/41_Ternary_Operator.js
+
+# Git workflow
+git status
+git add -A
+git commit -m "docs: update learning notes"
+git push
+
+# Playwright
+npm init playwright@latest
 npx playwright test
-```
-
-Run with UI mode:
-
-```bash
 npx playwright test --ui
-```
-
-Show the test report:
-
-```bash
+npx playwright codegen <url>
 npx playwright show-report
 ```
 
-## Contributing
+## Recommended Study Habit
 
-Contributions, issues, and feature requests are welcome. Please open an issue first to discuss major changes.
+| Time | Activity |
+|---|---|
+| Study session | Read the concept and run every example |
+| Next day | Modify one example and predict the result |
+| After practice | Solve an interview-style coding question |
+| Weekend | Review the chapter and explain it aloud |
 
-### Basic Workflow
+> Do not move to the next chapter until you can explain the previous one clearly.
 
-1. Fork the repository
-2. Create a branch for your change
-3. Open a pull request with a clear description of your changes
+## Resources
 
-## Notes
+- [JavaScript MDN Documentation](https://developer.mozilla.org/docs/Web/JavaScript)
+- [Node.js Documentation](https://nodejs.org/docs/latest/api/)
+- [Playwright Documentation](https://playwright.dev/docs/intro)
+- [VS Code Keyboard Shortcuts](https://code.visualstudio.com/docs/getstarted/keybindings)
 
-- This repository is intended for learning and practice purposes.
-- Examples are beginner-friendly and include explanations.
-- Code follows JavaScript best practices and conventions.
-- The project continues to expand with additional JavaScript topics and practical exercises.
+## Project Info
 
-## License
+| Item | Details |
+|---|---|
+| Author | Roshani Pagare |
+| Repository | [RoshaniPagare/LearningPlaywright](https://github.com/RoshaniPagare/LearningPlaywright) |
+| Stack | JavaScript · Node.js · Playwright |
+| Status | Actively expanding |
 
-This repository currently does not include a LICENSE file. Add a LICENSE if you want to specify reuse terms.
-
-## Author
-
-- Roshani Pagare
-
----
-
-### Future Enhancements
-
-Consider adding:
-- Small fixes for filenames or inconsistencies across chapters
-- A LICENSE file (MIT/Apache/Other)
-- package.json and Playwright configuration for runnable tests
-- More chapters on arrays, loops, functions, and async JavaScript
-- Additional practice tasks and interactive examples
+Happy learning and keep automating with confidence! 🚀
