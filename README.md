@@ -2,11 +2,11 @@
 
 LearningPlaywright is a beginner-friendly repository for learning JavaScript fundamentals and exploring Playwright concepts with practical examples.
 
-Latest updates (2026-10-15)
+Latest updates (2026-12-08)
 
-- Updated the repository structure to match the current folders in the project.
-- Added the `chapter_07_if_else` chapter and the `Tasks` folder to the documentation.
-- Refined the README to better reflect the actual learning path and project layout.
+- Added Chapter 8: Switch Case examples.
+- Added Chapter 9: User Input (learning placeholder for interactive input concepts).
+- Added README documentation for every chapter and the Tasks folder.
 
 ## Repository
 
@@ -26,6 +26,8 @@ Latest updates (2026-10-15)
 | `chapter_05_Literal` | Literal types, values, and data concepts |
 | `chapter_06_Operators` | Arithmetic, assignment, comparison, logical, and ternary operators |
 | `chapter_07_if_else` | Conditional statements and decision-making examples |
+| `chapter_08_Switch_Case` | `switch`, `case`, `break`, default behavior, grouping, and strict matching examples |
+| `chapter_09_UserInput.js` | Planned/placeholder chapter for interactive JavaScript user input |
 | `README.md` | Project overview and onboarding guide |
 
 ## Topics Covered
@@ -80,6 +82,17 @@ Latest updates (2026-10-15)
 - `if`, `else if`, and `else` statements
 - Comparison-based branching
 - Real-world decision-making examples in JavaScript
+
+### Switch Case
+- `switch` statement syntax and usage
+- Multi-way branching with `switch`
+- Fall-through behavior and `break` statements
+- Practical examples using `switch` cases
+
+### User Input
+- Handling user input in JavaScript
+- Interactive examples for user-driven scenarios
+- Concepts of prompts, alerts, and input validation
 
 ## What You'll Find
 
