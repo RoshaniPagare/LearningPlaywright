@@ -22,16 +22,16 @@ This repository is my hands-on companion for learning JavaScript and building st
 
 | Chapter | Topic | Status |
 |---|---|---|
-| 01 | JavaScript Basics | ✅ Available |
-| 02 | JavaScript Concepts | ✅ Available |
-| 03 | Identifier Rules & VS Code Shortcuts | ✅ Available |
-| 04 | Types of Variables | ✅ Available |
-| 05 | Literals | ✅ Available |
-| 06 | Operators | ✅ Available |
-| 07 | If / Else | ✅ Available |
-| 08 | Switch Case | ✅ Available |
-| 09 | User Input | ✅ Available |
-| 10 | Loops | ✅ Available |
+| 01 | [JavaScript Basics](chapter_01_Basics/README.md) | ✅ Available |
+| 02 | [JavaScript Concepts](chapter_02_Javascript_Concepts/README.md) | ✅ Available |
+| 03 | [Identifier Rules & VS Code Shortcuts](chapter_03_Identifier_Literals/README.md) | ✅ Available |
+| 04 | [Types of Variables](chapter_04_TypesOfVariables/README.md) | ✅ Available |
+| 05 | [Literals](chapter_05_Literal/README.md) | ✅ Available |
+| 06 | [Operators](chapter_06_Operators/README.md) | ✅ Available |
+| 07 | [If / Else](chapter_07_if_else/README.md) | ✅ Available |
+| 08 | [Switch Case](chapter_08_Switch_Case/README.md) | ✅ Available |
+| 09 | [User Input](chapter_09_UserInput.js/README.md) | ✅ Available |
+| 10 | [Loops](chapter_10_Loops/README.md) | ✅ Available |
 | 11+ | Arrays, objects, functions, and more | 🚧 Coming soon |
 
 ## Repository Structure

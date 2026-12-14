@@ -1,43 +1,83 @@
-# Chapter 10: Loops
+# Chapter 10 — Loops
 
-## Topics
-- `for` loops
-- Interview-style for-loop conditions
-- `for...in`, `for...of`, and `forEach()`
-- `while` loops
-- `do...while` loops
-- `continue` statements
-- Infinite-loop risks and loop control
+Loops repeat a block of code. JavaScript provides `for`, `while`, `do...while`, and collection-oriented iteration patterns.
 
 ## Files
-- `71_for_loop.js` — prints `0` through `4`.
-- `72_for_loop_2.js` — prints ranges using named loop counters.
-- `73_IQ_for_loop.js` — for-loop condition interview example.
-- `74_for_loop_IQ2.js` — gift/grade-style loop conditions and an infinite-loop interview example.
-- `75_For_IN_Of_Each.js` — reserved for `for...in`, `for...of`, and `forEach()` examples; currently empty.
-- `76_while_loop.js` — counting up with `while` loops.
-- `77_do_while.js` — basic `do...while` behavior and a one-execution comparison.
-- `78_do_while_2.js` — retry-style `do...while` example.
-- `79_IQ.js` — countdown using a `while` loop.
-- `80_IQ2.js` — `do...while` with a decreasing counter.
-- `81_IQ3.js` — skips an iteration with `continue`.
-- `82_IQ4.js` — loop truthiness and body execution with while and do-while examples.
 
-## Run an Example
+| Range | Purpose |
+|---|---|
+| `71_for_loop.js` – `74_for_loop_IQ2.js` | Basic `for` loops and interview conditions. |
+| `75_For_IN_Of_Each.js` | Reserved for `for...in`, `for...of`, and `forEach()` examples. |
+| `76_while_loop.js` – `82_IQ4.js` | `while`, `do...while`, countdown, retry, and `continue` examples. |
+
+## Concepts covered
+
+### `for` loop
+
+```javascript
+for (let i = 0; i < 5; i++) {
+    console.log(i);
+}
+```
+
+The loop initializes `i`, checks `i < 5`, executes the body, and increments `i`.
+
+### `while` loop
+
+```javascript
+let attempt = 0;
+while (attempt < 3) {
+    console.log(attempt);
+    attempt++;
+}
+```
+
+The condition is checked before each iteration.
+
+### `do...while` loop
+
+```javascript
+let retry = 0;
+do {
+    console.log(retry);
+    retry++;
+} while (retry <= 4);
+```
+
+The body executes at least once because the condition is checked after the first iteration.
+
+### `continue`
+
+```javascript
+for (let i = 0; i < 3; i++) {
+    if (i === 1) continue;
+    console.log(i);
+}
+```
+
+## Loop cheatsheet
+
+| Loop | Condition timing | Typical use |
+|---|---|---|
+| `for` | Before each iteration | Known or counter-based iteration |
+| `while` | Before each iteration | Continue until an external condition changes |
+| `do...while` | After first iteration | Guarantee at least one execution |
+
+## How to run
+
 ```bash
 node chapter_10_Loops/71_for_loop.js
 node chapter_10_Loops/76_while_loop.js
 node chapter_10_Loops/77_do_while.js
+node chapter_10_Loops/79_IQ.js
 node chapter_10_Loops/81_IQ3.js
 ```
 
-## Key Reminder
-A `for` loop follows this structure:
+## Takeaway
 
-```javascript
-for (initialization; condition; increment) {
-    // repeated code
-}
-```
+Every loop needs a progress or termination mechanism. Verify the condition and counter update before running examples that may appear infinite.
 
-Before running interview examples, check that the condition changes toward termination. A missing condition or missing counter update can create an infinite loop.
+## Additional Links
+
+- [MDN: Loops and iteration](https://developer.mozilla.org/docs/Web/JavaScript/Guide/Loops_and_iteration)
+- [MDN: for statement](https://developer.mozilla.org/docs/Web/JavaScript/Reference/Statements/for)
