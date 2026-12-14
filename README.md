@@ -217,15 +217,28 @@ node chapter_10_For_Loop/73_IQ_for_loop.js
 
 ## Practice Tasks
 
-Location: `Tasks/`
+### Practice Task Details
 
-- Ternary operator exercises
-- Increment and decrement exercises
-- If/else scenarios such as bug severity, health reports, HTTP status categories, and login lockouts
+| Task | Problem and expected learning |
+|---|---|
+| `Task1_Chapter_06_Ternary_Operator.js` | Finds the maximum of two numbers, then finds the maximum of three numbers using nested ternary expressions. |
+| `Task2_Chapter_06_increment_decreament.js` | Predicts the final value of a mixed pre-increment and post-increment expression. |
+| `Bug Severity Classifier.js` | Converts an impact score to Critical, High, Medium, Low, or Invalid using range checks. |
+| `HTTP Status Code Categorizer.js` | Categorizes status codes into Success, Redirection, Client Error, Server Error, or Invalid. |
+| `Build Health Reporter.js` | Converts a test-pass percentage into Green, Stable, Unstable, or Broken Build, with deployment-block guidance. |
+| `Login_Lockout After_Failed_Attempts.js` | Reports successful login, attempts remaining, or an account lock at three failed attempts. |
+| `Test Case_Pass_Fail_Verdict.js` | Uses strict equality to compare actual and expected test results and print a passed or failed verdict. |
+
+Location: `Tasks/`
 
 ```bash
 node Tasks/Task1_Chapter_06_Ternary_Operator/Task1_Ternary_Operator.js
 node Tasks/Task2/Task2_Chapter_06_increment_decreament.js
+node 'Tasks/Task3_If_Else/Bug Severity Classifier.js'
+node 'Tasks/Task3_If_Else/HTTP Status Code Categorizer.js'
+node 'Tasks/Task3_If_Else/Build Health Reporter.js'
+node 'Tasks/Task3_If_Else/Login_Lockout After_Failed_Attempts.js'
+node 'Tasks/Task3_If_Else/Test Case_Pass_Fail_Verdict.js'
 ```
 
 ## Useful Commands
@@ -279,3 +292,140 @@ npx playwright show-report
 | Status | Actively expanding |
 
 Happy learning and keep automating with confidence! 🚀
+
+## Detailed Exercise Guide
+
+The examples are designed to be read and run one at a time. Begin with the earliest file in a chapter, observe the console output, change a value, and run the file again.
+
+### Chapter 1 — JavaScript and Node.js Basics
+
+| Exercise | What it demonstrates |
+|---|---|
+| `01_Basics.js` | Uses `console.log()` to print a welcome message. |
+| `02_JS.js` | Declares `let a`, prints it, and repeats work with a loop while calling a function; this also introduces `process.platform` and function placement. |
+| `03_JS_Verify_Setup.js` | Prints the operating system platform, CPU architecture, and installed Node.js version with `process.platform`, `process.arch`, and `process.version`. |
+| `04_HotCode.js` | Defines a JavaScript function, calls it thousands of times in a loop, and prints the final result. |
+
+### Chapter 2 — JavaScript Fundamentals
+
+| Exercise | What it demonstrates |
+|---|---|
+| `05_JS_Basics.js` | Declares a `var` variable and prints its value. |
+| `06_Identifier_Rules.js` | Shows valid identifiers, valid `$` and `_` characters, invalid starting digits and reserved words, case sensitivity, Unicode identifiers, and naming mistakes that JavaScript rejects. |
+| `07_Identifier_Names_Part2.js` | Compares naming styles including lowercase, camelCase, PascalCase, snake_case, screaming snake case, Hungarian-style names, and invalid kebab-case. |
+| `08_JS_Comments.js` | Demonstrates single-line comments, multiline comments, commented-out code, and VS Code comment shortcuts. |
+
+### Chapter 3 — Identifiers and VS Code Shortcuts
+
+This chapter contains reference documentation rather than JavaScript exercises:
+
+- `VS_Code_Keyboardshortcut_mac.md` documents macOS shortcuts for editing, commenting, navigation, and VS Code operations.
+- `VS_Code_Keyboardshortcut_windows.md` provides the equivalent Windows/Linux-oriented shortcut reference.
+
+### Chapter 4 — Variables, Scope, and Hoisting
+
+| Exercise | What it demonstrates |
+|---|---|
+| `09_var_let_const.js` | Compares declarations and shows a real-like browser variable in a loop. |
+| `10_Functions.js` | Defines a function, calls it inside a loop, and prints repeated output. |
+| `11_Var_Explained.js` | Shows that a `var` can be reassigned and printed inside and outside a function. |
+| `12_let_variable_type.js` | Creates a mutable `let` variable and updates it to represent a retry attempt. |
+| `13_const.js` | Demonstrates a `const` declaration and the reassignment error that occurs when trying to change it. |
+| `14_Var_FunctionScoped.js` | Shows that `var` is function-scoped and can remain accessible outside a block inside the same function. |
+| `15_let_BlockedScoped.js` | Shows that `let` is block-scoped and is unavailable outside the block where it was created. |
+| `16_Hoisting.js` | Demonstrates `var` hoisting: the declaration is moved to the top but its value is not initialized until assignment. |
+| `17_Hoisting_function.js` | Calls a function declared later in the file, demonstrating function declaration hoisting. |
+| `18_let_Hoisting_TDZ.js` | Attempts to read `let` before declaration, demonstrating the Temporal Dead Zone and a `ReferenceError`. |
+| `19_let_hoisting_TDZ_block.js` | Demonstrates block-level TDZ behavior when `let` is referenced before initialization. |
+| `20_const_hoisting.js` | Shows that `const` is hoisted into a TDZ and must not be accessed before declaration and initialization. |
+
+### Chapter 5 — Literals and Values
+
+| Exercise | What it demonstrates |
+|---|---|
+| `22_Literal.js` | Uses string, boolean, and number literals and verifies their types with `typeof`. |
+| `23_null_vs_undeifned.js` | Compares `undefined` (declared but not assigned) with `null` (an intentional empty value). |
+| `24_Literal_all.js` | Demonstrates strings, numbers, booleans, `null`, `undefined`, objects, arrays, and `typeof`. |
+| `25_Literal_Number_all.js` | Covers integers, decimals, scientific notation, hexadecimal, binary, octal, large values, special numbers, and numeric type output. |
+| `26_String.js` | Compares single-quoted and double-quoted strings and inspects string types. |
+| `27_template_literal.js` | Uses backticks, variable interpolation, and generated strings such as names and URLs. |
+| `28_Backtick_single_double.js` | Compares `'...'`, `"..."`, and `` `...` `` while showing when template literals are useful. |
+
+### Chapter 6 — JavaScript Operators
+
+| Exercise | What it demonstrates |
+|---|---|
+| `29_AssignementOperator.js` | Uses assignment and compound assignment operators. |
+| `30_Arithmetic_Operator.js` | Performs addition, subtraction, multiplication, division, and remainder calculations. |
+| `31_modulus.js` | Uses `%` to find remainders, including examples useful for even/odd checks and repeated cycles. |
+| `32_exponential_Operator.js` | Uses `**` for exponentiation and compares exponent syntax with older alternatives. |
+| `33_IQ_Compound_Operators.js` | Predicts how compound assignment expressions change a variable. |
+| `34_Comparision_Operators.js` | Shows loose and strict equality and inequality operators. |
+| `35_Loose_Comparision.js` | Demonstrates `==` and `!=`, including JavaScript type coercion. |
+| `36_Strict_Comparision.js` | Demonstrates `===` and `!==`, which compare both type and value. |
+| `37_IQ_Loose_Strict.js` | Practices tricky loose and strict comparisons such as `0 == "0"`. |
+| `38_Confusing_Comparision.js` | Highlights surprising comparisons involving empty strings, `null`, `undefined`, booleans, strings, and numbers. |
+| `39_Logical_Operators.js` | Demonstrates `&&`, `||`, and `!`, plus truthy and falsy behavior. |
+| `40_String_Operator.js` | Uses `+` to concatenate strings and variables. |
+| `41_Ternary_Operator.js` | Uses `condition ? trueValue : falseValue` for voting, PASS/FAIL, URLs, and browser mode decisions. |
+| `42_TypeOf_Operator.js` | Uses `typeof` to identify strings, numbers, booleans, objects, arrays, `null`, functions, and `undefined`. |
+| `43_null_operator.js` | Examines `null` comparisons and the special loose-equality relationship with `undefined`. |
+| `44_increament_decreament.js` | Compares prefix and postfix increment/decrement behavior. |
+| `45_Post_increament.js` | Shows that postfix `++` returns the old value and updates the variable afterward. |
+| `46_IQ_increament_OP.js` | Practices a mixed increment/decrement expression. |
+| `47_Advanced_Increament_OP.js` | Solves expressions that combine pre-increment, post-increment, and arithmetic precedence. |
+
+### Chapter 7 — If and Else
+
+| Exercise | What it demonstrates |
+|---|---|
+| `48_if_else.js` | Uses a basic age condition to select one of two outputs. |
+| `49_if_elseif_else.js` | Builds an if/else-if/else grade ladder. |
+| `50_REAL_if_else.js` | Combines age, login status, and role decisions in realistic scenarios. |
+| `51_API_If_Else.js` | Uses an HTTP status code to decide whether APIs are healthy. |
+| `52_IO_IF_ELSE.js` | Defines truthy and falsy values through examples such as strings, numbers, arrays, objects, `null`, `0`, `NaN`, `undefined`, and `false`. |
+| `53_if_else_real.js` | Checks login credentials and account lock status using compound conditions. |
+| `54_IQ.js` and `55_IQ.js` | Review common conditional output and nested-structure interview questions. |
+| `56_even_odd_nember.js` | Uses `% 2 === 0` to classify a number as even or odd. |
+| `57_Grade_calculator.js` | Converts numeric marks into A, B, C, D, or fail-style grades. |
+| `58_leap_year.js` | Implements leap-year rules: divisible by 4 and not 100, unless also divisible by 400. |
+
+### Chapter 8 — Switch Case
+
+| Exercise | What it demonstrates |
+|---|---|
+| `59_switch_case.js` | Matches a weekday against separate `case` values. |
+| `60_NoBreak.js` | Demonstrates fall-through when a matching `case` does not contain `break`. |
+| `61_default.js` | Uses `default` when no matching case exists. |
+| `62_Real_Time_Example.js` | Maps an HTTP-style response code to a user-facing message. |
+| `63_Switch_Group.js` | Groups browser names that should produce the same project output. |
+| `64_IQ.js` | Uses strict switch matching in an interview-style fruit example. |
+| `65_IQ2.js` | Uses `switch (true)` to match the first true ranged condition. |
+| `66_IQ3.js` | Practices expected output and strict matching in a switch expression. |
+| `67_IQ4.js` | Compares separate number `5` and string `"5"` cases to demonstrate strict matching. |
+
+### Chapter 9 — User Input
+
+| Exercise | What it demonstrates |
+|---|---|
+| `68_userInput.js` | Uses browser `prompt()`, converts the returned string with `Number()`, and prints whether the value is even or odd. |
+| `69_NodeJs_readline.js` | Creates a Node.js `readline` interface, asks for terminal input asynchronously, converts it to a number, and closes the interface. |
+| `70_promptsync.js` | Uses the `prompt-sync` package to read a value synchronously and classify it as even or odd. |
+
+Run these examples with:
+
+```bash
+node chapter_09_UserInput.js/69_NodeJs_readline.js
+npm install
+node chapter_09_UserInput.js/70_promptsync.js
+```
+
+`68_userInput.js` is intended for a browser environment or an HTML page, because Node.js does not provide the browser `prompt()` function.
+
+### Chapter 10 — For Loops
+
+| Exercise | What it demonstrates |
+|---|---|
+| `71_for_loop.js` | Prints the values `0` through `4` using initialization, condition, and increment expressions. |
+| `72_for_loop_2.js` | First prints `0` through `9` with a variable named `roshani`. The additional block contains an unfinished/incorrect increment variable and should be reviewed before running. |
+| `73_IQ_for_loop.js` | Is an interview-style loop example. Its current `i++` condition returns the current value and can create a non-terminating loop, so analyze it rather than running it unattended. |
