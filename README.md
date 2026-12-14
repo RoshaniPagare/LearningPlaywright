@@ -31,7 +31,7 @@ This repository is my hands-on companion for learning JavaScript and building st
 | 07 | If / Else | ✅ Available |
 | 08 | Switch Case | ✅ Available |
 | 09 | User Input | ✅ Available |
-| 10 | For Loop | ✅ Available |
+| 10 | Loops | ✅ Available |
 | 11+ | Arrays, objects, functions, and more | 🚧 Coming soon |
 
 ## Repository Structure
@@ -47,11 +47,12 @@ LearningPlaywright/
 ├── chapter_07_if_else/
 ├── chapter_08_Switch_Case/
 ├── chapter_09_UserInput.js/
-├── chapter_10_For_Loop/
+├── chapter_10_Loops/
 ├── Tasks/
 │   ├── Task1_Chapter_06_Ternary_Operator/
-│   ├── Task2/
-│   └── Task3_If_Else/
+│   ├── Task2_Chapter_06/
+│   ├── Task3_chapter_07_If_Else/
+│   └── Task_4_chapter_10_If_else_loop/
 └── README.md
 ```
 
@@ -203,17 +204,20 @@ node chapter_09_UserInput.js/69_NodeJs_readline.js
 node chapter_09_UserInput.js/70_promptsync.js
 ```
 
-### Chapter 10 — For Loop
+### Chapter 10 — Loops
 
-Location: `chapter_10_For_Loop/`
+Location: `chapter_10_Loops/`
 
-Covers basic `for` loop syntax, loop counters, conditions, and increment expressions.
+Covers `for`, `while`, and `do...while` loops, counters, conditions, increments, decrements, `continue`, and interview-style loop behavior. It also reserves a file for `for...in`, `for...of`, and `forEach()` examples.
 
 ```bash
-node chapter_10_For_Loop/71_for_loop.js
-node chapter_10_For_Loop/72_for_loop_2.js
-node chapter_10_For_Loop/73_IQ_for_loop.js
+node chapter_10_Loops/71_for_loop.js
+node chapter_10_Loops/76_while_loop.js
+node chapter_10_Loops/77_do_while.js
+node chapter_10_Loops/81_IQ3.js
 ```
+
+> Some interview examples intentionally demonstrate missing conditions or counters. Analyze and terminate these carefully; they can run indefinitely.
 
 ## Practice Tasks
 
@@ -228,17 +232,19 @@ node chapter_10_For_Loop/73_IQ_for_loop.js
 | `Build Health Reporter.js` | Converts a test-pass percentage into Green, Stable, Unstable, or Broken Build, with deployment-block guidance. |
 | `Login_Lockout After_Failed_Attempts.js` | Reports successful login, attempts remaining, or an account lock at three failed attempts. |
 | `Test Case_Pass_Fail_Verdict.js` | Uses strict equality to compare actual and expected test results and print a passed or failed verdict. |
+| `Task_4.1_Identify_tringle.js` | Classifies three side lengths as equilateral or isosceles using `if-else`; the isosceles branch needs correction and scalene logic may still need to be completed. |
 
 Location: `Tasks/`
 
 ```bash
 node Tasks/Task1_Chapter_06_Ternary_Operator/Task1_Ternary_Operator.js
-node Tasks/Task2/Task2_Chapter_06_increment_decreament.js
-node 'Tasks/Task3_If_Else/Bug Severity Classifier.js'
-node 'Tasks/Task3_If_Else/HTTP Status Code Categorizer.js'
-node 'Tasks/Task3_If_Else/Build Health Reporter.js'
-node 'Tasks/Task3_If_Else/Login_Lockout After_Failed_Attempts.js'
-node 'Tasks/Task3_If_Else/Test Case_Pass_Fail_Verdict.js'
+node Tasks/Task2_Chapter_06/Task2_Chapter_06_increment_decreament.js
+node 'Tasks/Task3_chapter_07_If_Else/Bug Severity Classifier.js'
+node 'Tasks/Task3_chapter_07_If_Else/HTTP Status Code Categorizer.js'
+node 'Tasks/Task3_chapter_07_If_Else/Build Health Reporter.js'
+node 'Tasks/Task3_chapter_07_If_Else/Login_Lockout After_Failed_Attempts.js'
+node 'Tasks/Task3_chapter_07_If_Else/Test Case_Pass_Fail_Verdict.js'
+node 'Tasks/Task_4_chapter_10_If_else_loop/Task_4.1_Identify_tringle.js'
 ```
 
 ## Useful Commands
@@ -422,10 +428,19 @@ node chapter_09_UserInput.js/70_promptsync.js
 
 `68_userInput.js` is intended for a browser environment or an HTML page, because Node.js does not provide the browser `prompt()` function.
 
-### Chapter 10 — For Loops
+### Chapter 10 — Loops
 
 | Exercise | What it demonstrates |
 |---|---|
-| `71_for_loop.js` | Prints the values `0` through `4` using initialization, condition, and increment expressions. |
-| `72_for_loop_2.js` | First prints `0` through `9` with a variable named `roshani`. The additional block contains an unfinished/incorrect increment variable and should be reviewed before running. |
-| `73_IQ_for_loop.js` | Contains interview-style loop experiments: the first loop never executes because `i > 1` is false initially; the second snippet has an intentionally incomplete `for` condition and requires all three loop clauses to be written correctly. |
+| `71_for_loop.js` | Prints `0` through `4` using loop initialization, a condition, and `i++`. |
+| `72_for_loop_2.js` | Uses custom counter names to print values from `0` through `9` and `0` through `10`. |
+| `73_IQ_for_loop.js` | Demonstrates that a `for` loop does nothing when its initial condition is false. |
+| `74_for_loop_IQ2.js` | Demonstrates loop conditions, `if-else` inside a loop, and also contains an interview example with a missing loop condition that can run forever. |
+| `75_For_IN_Of_Each.js` | Reserved for `for...in`, `for...of`, and `forEach()` examples; this file is currently empty. |
+| `76_while_loop.js` | Uses `while` loops to count up from `0` and `1`, with counter updates inside the loop body. |
+| `77_do_while.js` | Runs a `do...while` loop at least once and contrasts it with a loop whose initial condition is false. |
+| `78_do_while_2.js` | Demonstrates a retry-style `do...while` loop and prints that retries are exhausted afterward. |
+| `79_IQ.js` | Uses a countdown `while` loop that decrements from `5` to `1`. |
+| `80_IQ2.js` | Demonstrates that `do...while` executes once even though the counter becomes negative and then fails the condition. |
+| `81_IQ3.js` | Uses `continue` to skip iteration `1` while printing `0` and `2`. |
+| `82_IQ4.js` | Compares a non-running `while` loop with a `do...while` loop that executes once, while also highlighting counter behavior that could prevent progress. |
