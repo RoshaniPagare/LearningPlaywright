@@ -30,8 +30,9 @@ This repository is my hands-on companion for learning JavaScript and building st
 | 06 | Operators | ✅ Available |
 | 07 | If / Else | ✅ Available |
 | 08 | Switch Case | ✅ Available |
-| 09 | User Input | 🚧 Planned |
-| 10+ | Loops, arrays, functions, and more | 🚧 Coming soon |
+| 09 | User Input | ✅ Available |
+| 10 | For Loop | ✅ Available |
+| 11+ | Arrays, objects, functions, and more | 🚧 Coming soon |
 
 ## Repository Structure
 
@@ -46,6 +47,7 @@ LearningPlaywright/
 ├── chapter_07_if_else/
 ├── chapter_08_Switch_Case/
 ├── chapter_09_UserInput.js/
+├── chapter_10_For_Loop/
 ├── Tasks/
 │   ├── Task1_Chapter_06_Ternary_Operator/
 │   ├── Task2/
@@ -190,7 +192,28 @@ node chapter_08_Switch_Case/67_IQ4.js
 
 Location: `chapter_09_UserInput.js/`
 
-This folder is a planned learning space for browser prompts, Node.js input, validation, and Playwright-based input scenarios.
+This folder covers three ways to read input in JavaScript:
+
+- Browser `prompt()` input
+- Node.js built-in `readline` input
+- Terminal input with `prompt-sync`
+
+```bash
+node chapter_09_UserInput.js/69_NodeJs_readline.js
+node chapter_09_UserInput.js/70_promptsync.js
+```
+
+### Chapter 10 — For Loop
+
+Location: `chapter_10_For_Loop/`
+
+Covers basic `for` loop syntax, loop counters, conditions, and increment expressions.
+
+```bash
+node chapter_10_For_Loop/71_for_loop.js
+node chapter_10_For_Loop/72_for_loop_2.js
+node chapter_10_For_Loop/73_IQ_for_loop.js
+```
 
 ## Practice Tasks
 
