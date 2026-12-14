@@ -9,7 +9,7 @@
 ## Files
 - `71_for_loop.js` — basic loop that prints `0` through `4`
 - `72_for_loop_2.js` — loop that prints `0` through `9` with a custom variable name
-- `73_IQ_for_loop.js` — reserved for an interview-style for-loop exercise (currently empty)
+- `73_IQ_for_loop.js` — interview-style increment and loop-question example
 
 ## Run an Example
 ```bash
