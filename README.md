@@ -428,4 +428,4 @@ node chapter_09_UserInput.js/70_promptsync.js
 |---|---|
 | `71_for_loop.js` | Prints the values `0` through `4` using initialization, condition, and increment expressions. |
 | `72_for_loop_2.js` | First prints `0` through `9` with a variable named `roshani`. The additional block contains an unfinished/incorrect increment variable and should be reviewed before running. |
-| `73_IQ_for_loop.js` | Is an interview-style loop example. Its current `i++` condition returns the current value and can create a non-terminating loop, so analyze it rather than running it unattended. |
+| `73_IQ_for_loop.js` | Contains interview-style loop experiments: the first loop never executes because `i > 1` is false initially; the second snippet has an intentionally incomplete `for` condition and requires all three loop clauses to be written correctly. |
