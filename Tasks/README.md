@@ -10,6 +10,7 @@ These exercises apply JavaScript operators and conditional logic to practical in
 | `Task2_Chapter_06` | Mixed increment and decrement expression practice. |
 | `Task3_chapter_07_If_Else` | Bug severity, HTTP status, build health, login lockout, and test verdict exercises. |
 | `Task_4_chapter_10_If_else_loop` | Triangle classification with `if-else`. |
+| `Task_4_chapter_10_If_else_loop/Task_4.2_FizzBuzz.js` | Prints numbers from 1 to 100; replaces multiples of 3 with "Fizz", multiples of 5 with "Buzz", and both with "FizzBuzz". |
 
 ## Concepts covered
 
@@ -46,6 +47,7 @@ node Tasks/Task2_Chapter_06/Task2_Chapter_06_increment_decreament.js
 node 'Tasks/Task3_chapter_07_If_Else/Bug Severity Classifier.js'
 node 'Tasks/Task3_chapter_07_If_Else/HTTP Status Code Categorizer.js'
 node 'Tasks/Task_4_chapter_10_If_else_loop/Task_4.1_Identify_tringle.js'
+node 'Tasks/Task_4_chapter_10_If_else_loop/Task_4.2_FizzBuzz.js'
 ```
 
 ## Takeaway
