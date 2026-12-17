@@ -32,7 +32,7 @@ This repository is my hands-on companion for learning JavaScript and building st
 | 08 | [Switch Case](chapter_08_Switch_Case/README.md) | ✅ Available |
 | 09 | [User Input](chapter_09_UserInput.js/README.md) | ✅ Available |
 | 10 | [Loops](chapter_10_Loops/README.md) | ✅ Available |
-| 11 | Arrays, objects, functions, and more | 🔄 Expanded |
+| 11 | [Arrays](chapter_11_Arrays/README.md) | ✅ Available |
 
 ## Repository Structure
 
@@ -48,6 +48,7 @@ LearningPlaywright/
 ├── chapter_08_Switch_Case/
 ├── chapter_09_UserInput.js/
 ├── chapter_10_Loops/
+├── chapter_11_Arrays/
 ├── Tasks/
 │   ├── Task1_Chapter_06_Ternary_Operator/
 │   ├── Task2_Chapter_06/
@@ -219,7 +220,7 @@ node chapter_10_Loops/81_IQ3.js
 
 > Some interview examples intentionally demonstrate missing conditions or counters. Analyze and terminate these carefully; they can run indefinitely.
 
-### Chapter 11 — Arrays, Objects, Functions, and More
+### Chapter 11 — Arrays
 
 Location: `chapter_11_Arrays/`
 
@@ -457,3 +458,12 @@ node chapter_09_UserInput.js/70_promptsync.js
 | `80_IQ2.js` | Demonstrates that `do...while` executes once even though the counter becomes negative and then fails the condition. |
 | `81_IQ3.js` | Uses `continue` to skip iteration `1` while printing `0` and `2`. |
 | `82_IQ4.js` | Compares a non-running `while` loop with a `do...while` loop that executes once, while also highlighting counter behavior that could prevent progress. |
+
+### Chapter 11 — Arrays
+
+| Exercise | What it demonstrates |
+|---|---|
+| `83_Arrays.js` | Creates arrays with literals, reads elements by index, shows out-of-range access returning `undefined`, and stores mixed types such as strings, numbers, booleans, and `null`. |
+| `84_Arrays1.js` | Compares array creation approaches: literals, `new Array(n)`, `new Array(a, b, c)`, `Array.of()`, and `Array.from()` including mapping characters to numbers. |
+| `85_Access_Array.js` | Reads elements by positive index, uses `at(-1)` through `at(-3)` for negative indexing, modifies existing elements, and appends with an out-of-range index. |
+| `86_Arrays_Adding_Removing.js` | Demonstrates `push`, `pop`, `unshift`, and `shift` to add and remove elements at the end and beginning of an array. |
