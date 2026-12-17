@@ -32,7 +32,7 @@ This repository is my hands-on companion for learning JavaScript and building st
 | 08 | [Switch Case](chapter_08_Switch_Case/README.md) | ✅ Available |
 | 09 | [User Input](chapter_09_UserInput.js/README.md) | ✅ Available |
 | 10 | [Loops](chapter_10_Loops/README.md) | ✅ Available |
-| 11+ | Arrays, objects, functions, and more | 🚧 Coming soon |
+| 11 | Arrays, objects, functions, and more | 🔄 Expanded |
 
 ## Repository Structure
 
@@ -218,6 +218,19 @@ node chapter_10_Loops/81_IQ3.js
 ```
 
 > Some interview examples intentionally demonstrate missing conditions or counters. Analyze and terminate these carefully; they can run indefinitely.
+
+### Chapter 11 — Arrays, Objects, Functions, and More
+
+Location: `chapter_11_Arrays/`
+
+Covers array literals, constructors, methods (`push`, `pop`, `unshift`, `shift`), indexing, `at()`, and type coercion.
+
+```bash
+node chapter_11_Arrays/83_Arrays.js
+node chapter_11_Arrays/84_Arrays1.js
+node chapter_11_Arrays/85_Access_Array.js
+node chapter_11_Arrays/86_Arrays_Adding_Removing.js
+```
 
 ## Practice Tasks
 
