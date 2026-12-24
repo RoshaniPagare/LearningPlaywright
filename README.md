@@ -224,13 +224,18 @@ node chapter_10_Loops/81_IQ3.js
 
 Location: `chapter_11_Arrays/`
 
-Covers array literals, constructors, methods (`push`, `pop`, `unshift`, `shift`), indexing, `at()`, and type coercion.
+Covers array literals, constructors, methods (`push`, `pop`, `unshift`, `shift`, `splice`), indexing, `at()`, searching, iterating, and transforming arrays.
 
 ```bash
 node chapter_11_Arrays/83_Arrays.js
 node chapter_11_Arrays/84_Arrays1.js
 node chapter_11_Arrays/85_Access_Array.js
 node chapter_11_Arrays/86_Arrays_Adding_Removing.js
+node chapter_11_Arrays/87_Add_Remove_part2.js
+node chapter_11_Arrays/88_RealTime_Example.js
+node chapter_11_Arrays/89_searching_IndexOf.js
+node chapter_11_Arrays/90_Iterate.js
+node chapter_11_Arrays/91_Transform_Array.js
 ```
 
 ## Practice Tasks
@@ -467,3 +472,8 @@ node chapter_09_UserInput.js/70_promptsync.js
 | `84_Arrays1.js` | Compares array creation approaches: literals, `new Array(n)`, `new Array(a, b, c)`, `Array.of()`, and `Array.from()` including mapping characters to numbers. |
 | `85_Access_Array.js` | Reads elements by positive index, uses `at(-1)` through `at(-3)` for negative indexing, modifies existing elements, and appends with an out-of-range index. |
 | `86_Arrays_Adding_Removing.js` | Demonstrates `push`, `pop`, `unshift`, and `shift` to add and remove elements at the end and beginning of an array. |
+| `87_Add_Remove_part2.js` | Uses `splice()` to remove and insert elements, and adds multiple values with `push()`. |
+| `88_RealTime_Example.js` | Applies add/remove methods to a browsers list and loops to find `Opera`. |
+| `89_searching_IndexOf.js` | Searches with `indexOf`, `lastIndexOf`, `includes`, `find`, `findIndex`, `findLast`, and `findLastIndex`. |
+| `90_Iterate.js` | Iterates with `for`, `for...of`, `for...in`, `forEach`, and `.entries()`. |
+| `91_Transform_Array.js` | Transforms arrays with `map`, `filter`, `reduce`, and `flat`. |
